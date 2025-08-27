@@ -1,0 +1,9 @@
+flask==2.3.3
+flask-cors==4.0.0
+librosa==0.10.1
+numpy==1.24.3
+soundfile==0.12.1
+werkzeug==2.3.7
+# Real pretrained model inference
+transformers==4.41.2
+# Install torch/torchaudio separately per platform (see README)
